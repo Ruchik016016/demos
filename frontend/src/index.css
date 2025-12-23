@@ -1,0 +1,187 @@
+.hero-section {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://cdnnew.igp.com/f_auto,q_auto,t_pnopt19prodlp/products/p-black-forest-cupcake-223374-m.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-subtitle {
+  color: #f8a22f;
+  font-family: cursive;
+  font-size: 26px;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 800;
+}
+
+.hero-tagline {
+  font-size: 22px;
+}
+
+.play-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-warning {
+  background-color: #f8a22f;
+  border: none;
+}
+
+
+
+/* <---------- ----------> */
+/* About Section */
+.about-section {
+  background: #ffffff;
+}
+
+.about-subtitle {
+  color: #f8a22f;
+  font-family: cursive;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.about-title {
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.about-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.icon-box {
+  width: 55px;
+  height: 55px;
+  background: #f8a22f;
+  color: #fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+/* <---------- ----------> */
+.contact-section {
+  min-height: 100vh;
+  background: #f4f6f8;
+  display: flex;
+  align-items: center;
+}
+
+.contact-box {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.contact-form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.contact-form button {
+  border-radius: 30px;
+  padding: 12px;
+  font-weight: 600;
+}
+
+
+/* <---> */
+.stats-section {
+  background-color: #1a1a1a; /* dark background */
+  color: #fff;
+}
+
+.stat-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-icon {
+  font-size: 36px;
+  color: #f8a22f; /* orange icons */
+  margin-bottom: 10px;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.stat-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #f8a22f; /* orange text */
+}
+
+/* <---------- ----------> */
+.text-orange {
+  color: #f7941d;
+}
+
+.cake-card {
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.cake-card:hover {
+  transform: translateY(-5px);
+}
+
+.cake-card .price {
+  font-weight: bold;
+  color: #f7941d;
+}
+
+.category-card {
+  background-color: #f7941d;
+  color: white;
+  border-radius: 10px;
+}
+
+.category-card h5 {
+  font-weight: bold;
+}
+
+.discount-section {
+  background: url("https://i.pinimg.com/1200x/38/05/3b/38053b7f203e653e298c129fb085266e.jpg") no-repeat center center;
+  background-size: cover;
+  border-radius: 10px;
+}
+
+.btn-orange {
+  background-color: #f7941d;
+  color: white;
+  border: none;
+}
+
+.btn-orange:hover {
+  background-color: #e07b1a;
+}

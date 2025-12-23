@@ -1,0 +1,19 @@
+.product-card {
+  border: none;
+  background: #f5f8fb;
+  padding: 15px;
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.price {
+  font-weight: bold;
+  color: #000;
+}
+
+.footer {
+  background: #111;
+}

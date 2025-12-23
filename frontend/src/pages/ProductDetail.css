@@ -1,0 +1,50 @@
+.product-title {
+  font-family: serif;
+  font-weight: bold;
+}
+
+.main-img {
+  border-radius: 6px;
+}
+
+.thumb-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.price {
+  color: #f27c2c;
+  margin: 10px 0;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+}
+
+.qty-box button {
+  border: none;
+  background: none;
+  padding: 6px 12px;
+}
+
+.qty-box span {
+  padding: 6px 12px;
+}
+
+.wishlist {
+  border: 1px solid #f27c2c;
+  background: none;
+  padding: 8px 10px;
+  color: #f27c2c;
+}
+
+.related-img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 5px;
+}
